@@ -46,7 +46,7 @@ function Details() {
   return (
     <>
       <div className=" relative w-full h-[80vh] overflow-hidden">
-        <ReactPlayer width="100vw" className="scale-125" muted={volume} loop={true} playing={true} controls={true} height="80vh" src={movie.youtube_trailer} />
+        <ReactPlayer width="100vw" className="sm:scale-125 scale-100"  muted={volume} loop={true} playing={true} controls={true} height="80vh" src={movie.youtube_trailer} />
         <div className="absolute left-20 bottom-36 w-[400px] hidden sm:block">
           <div className="bg-orange-700 text-white inline px-4 py-1 rounded text-sm ">
             IMDB rating {movie.imdb_rating}
